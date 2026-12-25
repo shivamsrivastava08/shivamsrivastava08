@@ -1,4 +1,4 @@
-# Hi, I am Shivam Srivastava 👋
+# Hi, I am Shivam Srivastava 
 
 > **Systems over noise. Intelligence in motion.**
 
@@ -6,7 +6,7 @@ I am a BCA '27 student from India, learning and building in **AI Automation & Pr
 
 ---
 
-## 🚀 Projects I'm Building
+## Projects I'm Building
 
 - **BidGuard AI** — an AI project I'm building to explore smarter, more careful decision-making.
 - **CampusBrain AI** — a campus-focused AI project I'm building to make student life a little easier.
@@ -14,7 +14,7 @@ I am a BCA '27 student from India, learning and building in **AI Automation & Pr
 
 ---
 
-## 🛠️ Skills
+## Skills
 
 `Python` · `JavaScript` · `HTML` · `CSS`
 
@@ -24,7 +24,7 @@ I am a BCA '27 student from India, learning and building in **AI Automation & Pr
 
 ## 🤝 Connect With Me
 
-- 💼 LinkedIn: [linkedin.com/in/shivamsrivastava08](https://www.linkedin.com/in/shivamsrivastava08/)
+- LinkedIn: [linkedin.com/in/shivamsrivastava08](https://www.linkedin.com/in/shivamsrivastava08/)
 
 ---
 
